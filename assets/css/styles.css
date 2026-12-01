@@ -1204,6 +1204,273 @@ dialog::backdrop {
 }
 
 /* ==========================================================================
+   Page 5: Obsidian Border Press Kit
+   ========================================================================== */
+
+.press-main {
+  position: relative;
+  z-index: 2;
+  padding-block: clamp(2rem, 4.5vw, 3.5rem) clamp(3.5rem, 6vw, 5rem);
+  padding-inline: clamp(1rem, 3vw, 1.5rem);
+  background:
+    radial-gradient(ellipse 75% 40% at 50% 0%, rgba(56, 189, 248, 0.1), transparent 70%),
+    var(--bg-void);
+}
+
+.press-container {
+  max-inline-size: var(--container-wide);
+  margin-inline: auto;
+  display: grid;
+  gap: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.press-hero {
+  overflow: hidden;
+}
+
+.press-hero-media {
+  position: relative;
+  aspect-ratio: 2464 / 1412;
+  max-block-size: 460px;
+  inline-size: 100%;
+  overflow: hidden;
+  border-block-end: 1px solid var(--border-subtle);
+  background: #060911;
+}
+
+.press-hero-media img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.press-hero-body {
+  padding: clamp(1.35rem, 3vw, 2rem);
+  display: grid;
+  gap: 1rem;
+}
+
+.press-hero-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem 1.5rem;
+}
+
+.press-hero-head h1 {
+  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  margin-block-start: 0.35rem;
+}
+
+.press-downloads-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.press-jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-block-start: 0.65rem;
+  border-block-start: 1px solid var(--border-subtle);
+}
+
+.press-jump-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 36px;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: rgba(17, 24, 39, 0.72);
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.press-jump-nav a:hover {
+  border-color: var(--accent-ice);
+  color: var(--accent-ice-bright);
+  text-decoration: none;
+}
+
+.press-factions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 1rem;
+}
+
+.press-faction-card {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: center;
+  padding: 0.9rem;
+  border-radius: var(--radius-md);
+  background: rgba(17, 24, 39, 0.78);
+  border: 1px solid var(--border-subtle);
+  border-inline-start: 4px solid var(--faction-accent, var(--accent-ice));
+}
+
+.press-portrait-btn {
+  border: 0;
+  padding: 0;
+  border-radius: var(--radius-sm);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.08), transparent 72%);
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.press-faction-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faction-accent, var(--accent-ice-bright));
+}
+
+.press-faction-body h3 {
+  font-size: 1.05rem;
+  margin-block: 0.1rem 0.25rem;
+}
+
+.press-faction-unlock {
+  font-size: 0.8rem;
+  color: var(--accent-magma);
+  margin-block-end: 0.35rem;
+}
+
+.press-faction-body p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.press-faction-dl {
+  display: inline-block;
+  margin-block-start: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.press-video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1rem;
+  margin-block-end: 1.15rem;
+}
+
+.press-video-card {
+  padding: 0.9rem;
+  border-radius: var(--radius-md);
+  background: rgba(17, 24, 39, 0.78);
+  border: 1px solid var(--border-subtle);
+  display: grid;
+  gap: 0.55rem;
+}
+
+.press-video-card video {
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: var(--radius-sm);
+  background: #02050d;
+}
+
+.press-media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1rem;
+}
+
+.press-asset-card {
+  margin: 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: rgba(17, 24, 39, 0.78);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.press-asset-card .gallery-trigger {
+  border: 0;
+  border-radius: 0;
+}
+
+.press-asset-card .gallery-trigger img {
+  object-fit: contain;
+  background: #050811;
+}
+
+.press-asset-card.press-checker .gallery-trigger img {
+  background-color: #0b1120;
+  background-image:
+    linear-gradient(45deg, rgba(148, 163, 184, 0.08) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(148, 163, 184, 0.08) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(148, 163, 184, 0.08) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(148, 163, 184, 0.08) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+  padding: 0.75rem;
+}
+
+.press-asset-foot {
+  padding: 0.65rem 0.85rem;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  border-block-start: 1px solid var(--border-subtle);
+}
+
+.press-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.press-badge {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--accent-ice-bright);
+}
+
+.press-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  gap: 0.9rem;
+}
+
+.press-items-grid .gallery-trigger img {
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  padding: 0.65rem;
+}
+
+.press-features-list {
+  margin: 0.85rem 0 0;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+}
+
+.press-features-list strong {
+  color: var(--text-primary);
+}
+
+.press-section-note {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  margin-block-end: 1rem;
+}
+
+/* ==========================================================================
    Shared Footer
    ========================================================================== */
 

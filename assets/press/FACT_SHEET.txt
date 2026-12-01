@@ -1,0 +1,26 @@
+OBSIDIAN BORDER — PRESS FACT SHEET
+================================================
+Title         : Obsidian Border
+Tagline       : Direct the flow. Claim the grid. Survive the Sunderance.
+Developer     : Quantum Bear Studios LLC (Creator: S. Adam Blake)
+Genre         : Real-Time Hex-Grid Strategy / Tactical Territory Control
+Platforms     : Windows PC (64-bit, Steam)
+Engine        : Unreal Engine 5.8
+Players       : 1-6 Players (Solo Campaign, AI Skirmish, Serverless P2P Multiplayer)
+Campaign      : 29 Authored Levels across 6 Chapters + 5 Unique Faction Endings
+Factions      : 6 (Ice, Plasma, Dark, Light, Mineral, Lava)
+Win Modes     : 4 (Area, Capture Specific Tile, Resources, Annihilation)
+Items         : 9 Tactical Items | 5 Dedicated Skirmish Maps + Map Builder
+Achievements  : 16 Steam Achievements
+Trailer       : https://youtu.be/qjF623c5bd4
+Website       : https://quantumbear.com/
+Game Page     : https://quantumbear.com/obsidian-border/
+Press Kit     : https://quantumbear.com/press/
+Press Contact : contact@quantumbear.com
+Support       : support@quantumbear.com
+
+AI TRANSPARENCY & MONETIZATION PERMISSION:
+AI tools were used as part of offline development (coding assistance and offline
+pre-generated art/audio assets verified by the developer); no live AI runs in-game.
+Quantum Bear Studios LLC grants press, streamers, and video creators permission to
+capture, broadcast, and monetize gameplay, screenshots, trailers, and press kit assets.
